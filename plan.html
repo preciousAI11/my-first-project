@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous" />
+    <title>fitness Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- starting header -->
+    <header class="guess">
+        <nav>
+            <!-- <div class="logo">VI <span>P</span></div> -->
+            <div class="open"><i class="fa-solid fa-bars"></i></div>
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">about</a></li>
+                <li><a href="services.html">services</a></li>
+                <li><a href="trainers.html">trainers</a></li>
+                <li><a href="plan.html" class="active">plan</a></li>
+                <li><a href="register.html">register</a></li>
+                <div class="close"><i class="fa-solid fa-times"></i></div>
+            </ul>
+        </nav>
+        <div class="content">
+            <!-- <h1>Fitness gym</h1>
+            <button class="btn">get started</button> -->
+        </div>
+    </header>
+     <!-- start plan -->
+     <section class="pricing-table">
+        <h1>OUR PLAN</h1> <br> <br>
+        <h1>choose your Plan</h1>
+        <div class="pricing-card">
+            <div class="pricing-box">
+                <h2>basic</h2>
+                <h3><sup>#</sup>10,000<span>/mo</span></h3>
+                <p>1 month</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i>weight lifting</li>
+                    <li><i class="fa-solid fa-check"></i>cardio</li>
+                    <li><i class="fa-solid fa-check"></i>yoga</li>
+                    <li><i class="fa-solid fa-check"></i>training</li>
+                    <li><i class="fa-solid fa-check"></i>protein powder</li>
+                    
+                </ul>
+                <button class="btn">check out</button>
+            </div>
+            <div class="pricing-box">
+                <h2>standard</h2>
+                <h3><sup>#</sup>20,000<span>/mo</span></h3>
+                <p>3 months</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i>weight lifting</li>
+                    <li><i class="fa-solid fa-check"></i>cardio</li>
+                    <li><i class="fa-solid fa-check"></i>yoga</li>
+                    <li><i class="fa-solid fa-check"></i>training</li>
+                    <li><i class="fa-solid fa-check"></i>protein powder</li>
+                    
+                </ul>
+                <button class="btn">check out</button>
+            </div>
+            <div class="pricing-box">
+                <h2>premium</h2>
+                <h3><sup>#</sup>35,000<span>/mo</span></h3>
+                <p>6 months</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i>weight lifting</li>
+                    <li><i class="fa-solid fa-check"></i>cardio</li>
+                    <li><i class="fa-solid fa-check"></i>yoga</li>
+                    <li><i class="fa-solid fa-check"></i>training</li>
+                    <li><i class="fa-solid fa-check"></i>protein powder</li>
+                    <li><i class="fa-solid fa-check"></i>treadmill</li>
+                    
+                </ul>
+                <button class="btn">check out</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- start footer -->
+    <footer>
+        created by &copy;precious ifeanyi all rights reserved 2022
+    </footer>
+
+     <!-- javascript section -->
+     <script>
+        var mainmenu = document.querySelector('.links')
+        var openmenu = document.querySelector('.open')
+        var closemenu = document.querySelector('.close')
+
+        openmenu.addEventListener('click', show)
+        closemenu.addEventListener('click', close)
+
+        function show() {
+            mainmenu.style.display = 'flex'
+            mainmenu.style.right = '0'
+        }
+        function close() {
+            mainmenu.style.right = '-60%'
+        }
+
+
+    </script>
+

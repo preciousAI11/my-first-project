@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous" />
+    <title>fitness Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- starting header -->
+    <header class="guess">
+        <nav>
+            <!-- <div class="logo">VI <span>P</span></div> -->
+            <div class="open"><i class="fa-solid fa-bars"></i></div>
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">about</a></li>
+                <li><a href="services.html">services</a></li>
+                <li><a href="trainers.html" class="active">trainers</a></li>
+                <li><a href="plan.html">plan</a></li>
+                <li><a href="register.html">register</a></li>
+                <div class="close"><i class="fa-solid fa-times"></i></div>
+            </ul>
+        </nav>
+        <!-- <div class="content">
+            <h1>Fitness gym</h1>
+            <button class="btn">get started</button>
+        </div> -->
+    </header>
+    <!-- start trainers -->
+    <section class="trainers">
+        <h1>our trainers</h1>
+        <p> We have qualified and well trained trainers who will be able to help you with your physical fitness and also
+            manage our gym. They help in any case whereby you find it difficult to comprehend with a gym equipment and
+            also put you true if you find it hard participating in an exercise like yoga , push - ups etc. </p>
+    </section>
+    <div class="items">
+        <div class="item">
+            <img src="img/trainer1.jpg" alt="x">
+            <div class="inner">
+                <div class="info">
+                    <h4>John wick</h4>
+                    <p>online coach</p>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="img/trainer.jpg" alt="x">
+            <div class="inner">
+                <div class="info">
+                    <h4>steve harvey</h4>
+                    <p>online coach</p>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="img/trainer3.jpg" alt="x">
+            <div class="inner">
+                <div class="info">
+                    <h4>Dwayne johnson</h4>
+                    <p>online coach</p>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="img/trainer4.jpg" alt="x">
+            <div class="inner">
+                <div class="info">
+                    <h4>Jace norman</h4>
+                    <p>online coach</p>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- start footer -->
+    <footer>
+        created by &copy;precious ifeanyi all rights reserved 2022
+    </footer>
+
+
+    <!-- javascript section -->
+    <script>
+        var mainmenu = document.querySelector('.links')
+        var openmenu = document.querySelector('.open')
+        var closemenu = document.querySelector('.close')
+
+        openmenu.addEventListener('click', show)
+        closemenu.addEventListener('click', close)
+
+        function show() {
+            mainmenu.style.display = 'flex'
+            mainmenu.style.right = '0'
+        }
+        function close() {
+            mainmenu.style.right = '-60%'
+        }
+
+
+    </script>
